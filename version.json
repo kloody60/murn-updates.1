@@ -1,12 +1,12 @@
 {
-  "version": "1.8.2",
-  "notes": "استبدال الرسم في الصفحة الرئيسية بحركة ثلاثية الأبعاد تُظهر تجميع قطع الجهاز وتركيب المبرّد وتشغيل المراوح.",
-  "url": "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.2/Murn%20Interface.exe",
-  "sha256": "8F040B5B3DFD0430549225BFD85240855BF603F721C4E96AF73C601A1C9EA77A",
-  "ps1_url": "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.2/Murn1.ps1",
-  "ps1_sha256": "EA69190F992A094E64AC3F61C772D50BA8A0CC87572CEB10FA9793836E4020B7",
-  "ico_url": "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.2/falcon.ico",
-  "ico_sha256": "62248430C74CDD1FA2B3F42BB1BAD381C9472A513000FE0F77E41D8DF35767F6",
-  "png_url": "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.2/falcon.png",
-  "png_sha256": "D5E42ECF04A67581EAC910D6F30D5FDB4680266AE29ACF7AE66A23887FDF0A40"
+    "url":  "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.3/Murn%20Interface.exe",
+    "png_url":  "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.3/falcon.png",
+    "ps1_url":  "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.3/Murn1.ps1",
+    "ps1_sha256":  "AE661304BFCD9E1185F399492111EEE32BD895843D12AA3D07BF3B248A0A77E5",
+    "version":  "1.8.3",
+    "notes":  "إصلاح خلل خطير: البرنامج كان أحيانًا يرفع صلاحيات المدير بدون ما يظهر أي نافذة (يشتغل بالخلفية بدون ما يبين). السبب كان تعارض بين إعدادين داخليين أثناء رفع الصلاحيات، وتم إصلاحه بالكامل.",
+    "ico_url":  "https://raw.githubusercontent.com/kloody60/murn-updates.1/main/releases/1.8.3/falcon.ico",
+    "sha256":  "8F040B5B3DFD0430549225BFD85240855BF603F721C4E96AF73C601A1C9EA77A",
+    "png_sha256":  "D5E42ECF04A67581EAC910D6F30D5FDB4680266AE29ACF7AE66A23887FDF0A40",
+    "ico_sha256":  "62248430C74CDD1FA2B3F42BB1BAD381C9472A513000FE0F77E41D8DF35767F6"
 }
