@@ -1,11 +1,11 @@
 {
-    "versionCode":  203,
-    "versionName":  "1.1.0.103",
-    "apkUrl":  "https://github.com/kloody60/murn-updates.1/releases/download/apk-103/Murn-debug.apk",
-    "sha256":  "2239d1f9a975df80aaaec03b16137e23d6d2bd9606f3c17e1a8ac7bc4585d112",
-    "sizeBytes":  118925635,
-    "minSdk":  29,
-    "mandatory":  false,
-    "notes":  "Murn 1.1.0.103",
-    "notes_en":  "Murn 1.1.0.103"
+  "versionCode": 209,
+  "versionName": "1.1.0.109",
+  "apkUrl": "https://github.com/kloody60/murn-releases/releases/download/build-109/Murn-debug.apk",
+  "sha256": "79ac215567e3badb6c2ab0207815b061aaaba5e37fa8f81df5af35ab6447a7ed",
+  "sizeBytes": 118925631,
+  "minSdk": 29,
+  "mandatory": false,
+  "notes": "",
+  "notes_en": ""
 }
